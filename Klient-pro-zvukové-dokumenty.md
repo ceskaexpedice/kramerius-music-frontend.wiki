@@ -1,4 +1,3 @@
-# Klient pro zvukové dokumenty
 
 Aplikace **Klient pro zvukové dokumenty** je rozcestník usnadňující přístup k digitalizovaným zvukovým nahrávkám uloženým v digitálních knihovnách, které využívají systém Kramerius. 
 Umožňuje výhledávat a procházet alba, umělce, žánry a sklady. Přehrávat skladby přes integrovaný přehrávač, vytvářet frontu skladeb a po přihlášení si mohou uživatelé vytvářet vlastní playlisty a přidávat alba a umělce do své knihovny.
