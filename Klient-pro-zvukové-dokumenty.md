@@ -10,7 +10,6 @@ Portál, který je aplikací vyvinutého modulu je dostupný na http://music.kra
 Jako úvodní stránka se uživateli načítá obrazovka s přehledem objektů rozdělených do jednotlivých Žánrů.
 Menu umožňuje Přihlášení uživatele, Hledání a Procházení.
 Uživatel v rámci modulu pracuje napříč zdrojovými digitálními knihovními.
-/Users/pavelkocourek/Desktop/home.png
 
 ## Anonymní přístup
 Systém umožňuje procházení a hledání pro nepřihlášené uživatele.
