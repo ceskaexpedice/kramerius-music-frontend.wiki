@@ -10,7 +10,8 @@ _Portál, který je aplikací vyvinutého modulu je dostupný na http://music.kr
 Jako úvodní stránka se uživateli načítá obrazovka s přehledem objektů rozdělených do jednotlivých Žánrů.
 Menu umožňuje Přihlášení uživatele, Hledání a Procházení.
 Uživatel v rámci modulu pracuje napříč zdrojovými digitálními knihovními.
-<img width="1202" alt="home" src="https://user-images.githubusercontent.com/6432774/147942140-2e900196-a86e-4a31-88fb-69b34c6843bd.png" width=30% height=30%>
+
+<img alt="home" src="https://user-images.githubusercontent.com/6432774/147942140-2e900196-a86e-4a31-88fb-69b34c6843bd.png" width=50% height=50%>
 
 
 ## Anonymní přístup
@@ -22,6 +23,7 @@ Přihlášenému uživateli se zobrazí profilový obrázek. Kliknutím na něj 
 
 Autorizovaný uživatel má možnost sestavování vlastních Playlistů a procházení své Knihovny Alb a Interpretů, které si v rámci procházení označí. 
 
+<img alt="menu" src="https://user-images.githubusercontent.com/6432774/147942944-3e039fc5-9a36-4516-95f1-f46b040376cf.png" width=30% height=30%>
 
 ## Vyhledávání
 Hledání probíhá formou našeptávání při zadávání jednotlivých písmen dotazu a doporučovány jsou objekty ve formě Alba, Skladby a Interpreta.
@@ -29,7 +31,7 @@ Výsledek vyhledávání je uspořádán do formy panelu s náhledem a základn�
 U objektu Album a Skladba je zobrazována zdrojová digitální knihovna formou loga.
 Stejně jako v klientu systému Kramerius je možné omezit hledání pouze na veřejně dostupné zvukové dokumenty.
 
-![vysledky](images/resultlist.png)
+![vysledky](images/resultlist.png width=50% height=50%>)
 
 
 ## Zobrazení
