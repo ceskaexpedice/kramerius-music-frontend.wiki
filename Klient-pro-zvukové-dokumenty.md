@@ -10,6 +10,7 @@ Portál, který je aplikací vyvinutého modulu je dostupný na http://music.kra
 Jako úvodní stránka se uživateli načítá obrazovka s přehledem objektů rozdělených do jednotlivých Žánrů.
 Menu umožňuje Přihlášení uživatele, Hledání a Procházení.
 Uživatel v rámci modulu pracuje napříč zdrojovými digitálními knihovními.
+![Rozcestnik](https://drive.google.com/drive/u/0/folders/1AXxNAs0B-GjwYHSZFHb7dwzhueHKtzgK)
 
 ## Anonymní přístup
 Systém umožňuje procházení a hledání pro nepřihlášené uživatele.
@@ -26,6 +27,8 @@ Hledání probíhá formou našeptávání při zadávání jednotlivých písme
 Výsledek vyhledávání je uspořádán do formy panelu s náhledem a základním metadatovým popisem. Z výsledku hledání je možnost zahájit přehrávání zvoleného objektu.
 U objektu Album a Skladba je zobrazována zdrojová digitální knihovna formou loga.
 Stejně jako v klientu systému Kramerius je možné omezit hledání pouze na veřejně dostupné zvukové dokumenty.
+
+![Result list](https://drive.google.com/drive/u/0/folders/1AXxNAs0B-GjwYHSZFHb7dwzhueHKtzgK)
 
 
 ## Zobrazení
