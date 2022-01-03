@@ -1,6 +1,6 @@
-# Klient vyvinutý pro zvukové dokumenty publikované v systému Kramerius.
+# Klient pro zvukové dokumenty publikované v systému Kramerius.
 
-Jedná se o univerzální přehrávací modul, který je zakomponovaný prostřednictvím API do systému Kramerius.
+Jedná se o univerzální přehrávací modul - software, který je zakomponovaný prostřednictvím API do systému Kramerius.
 Samotný přehrávač je nezávislou komponentou. 
 Modul přehrává fyzický soubor v běžných komerčních formátech a standardech (mp3, mpeg-4 audio, wav), ke kterému má přístup, a také  přehrává streamovaný obsah (např. z platformy wowza). 
 Na základě doprovodných informacích načtených prostřednictvím API je možné v rámci digitální knihovny řídit práva. (Ověřová je na možnosti přehrání úseku (ukázky).
@@ -9,3 +9,6 @@ Přehrávač zobrazuje další informace o objektu načtené prostřednictvím A
 Výběr polí k zobrazení a mapování externích informací je záležitost konfigurace.
 
 Modul přehrávače je volně dostupný pod licenci GNU GPL (jako systém Kramerius)
+Zvukové dokumenty budou dále podporovány v rámci vývoje Krameria
+
+Vyvinutý software je aplikován na portále Kramerius-music http://music.kramerius.org/
