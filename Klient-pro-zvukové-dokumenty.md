@@ -23,7 +23,7 @@ Přihlášenému uživateli se zobrazí profilový obrázek. Kliknutím na něj 
 
 Autorizovaný uživatel má možnost sestavování vlastních Playlistů a procházení své Knihovny Alb a Interpretů, které si v rámci procházení označí. 
 
-<img alt="menu" src="https://user-images.githubusercontent.com/6432774/147942944-3e039fc5-9a36-4516-95f1-f46b040376cf.png" width=30% height=30%>
+<img alt="menu" src="https://user-images.githubusercontent.com/6432774/147942944-3e039fc5-9a36-4516-95f1-f46b040376cf.png" width=10% height=10%>
 
 ## Vyhledávání
 Hledání probíhá formou našeptávání při zadávání jednotlivých písmen dotazu a doporučovány jsou objekty ve formě Alba, Skladby a Interpreta.
@@ -31,7 +31,8 @@ Výsledek vyhledávání je uspořádán do formy panelu s náhledem a základn�
 U objektu Album a Skladba je zobrazována zdrojová digitální knihovna formou loga.
 Stejně jako v klientu systému Kramerius je možné omezit hledání pouze na veřejně dostupné zvukové dokumenty.
 
-![vysledky](images/resultlist.png width=50% height=50%>)
+
+<img alt="resultlist" src="https://user-images.githubusercontent.com/6432774/147943231-9796e429-807c-4676-a8f5-c403d0d7f8a3.png" width=50% height=50%>
 
 
 ## Zobrazení
@@ -39,22 +40,23 @@ Stejně jako v klientu systému Kramerius je možné omezit hledání pouze na v
 Pro Album se zobrazuje přehled skladeb. 
 Ve spodní části obrazovky jsou doporučené - dle Žánru a Interpreta.
 
-![Detail](images/album.png)
+<img width="979" alt="album" src="https://user-images.githubusercontent.com/6432774/147943353-72e693d0-4e14-446a-9d65-fb2446191d72.png" width=50% height=50%>
 
 ## Přehrávačka
 Na spodní liště klienta se po volbě přehrát zobrazí přehrávaná skladba.
 Ta může být přehrána jednotlivě nebo v rámci přehrávané fronty skladeb. Tu lze otevřít ikonou šipky v pravé části panelu.
 V případě nedostatečných práv se zobrazí informace : Skladba není veřejně přístupná.
 
-![Prehrávačka](images/prehravacka.png)
+<img width="1212" alt="prehravacka" src="https://user-images.githubusercontent.com/6432774/147943451-a9681a0a-1537-4d8f-820d-2487af8078d8.png" width=50% height=50%>
 
 ## Procházení
 Digitální knihovnu lze procházet podle Žánru a Interpreta. Rozkliknutím vybrané položky přechází uživatel do zobrazení přehledu Alb, kterém do zvolené kategorie patří dle metadatovéhéo popisu.
 
 ## Playlisty
 Přihlášený uživatel má možnost vytváření Playlistů, do kterých lze zařazovat skladby a mít je pojmenované.
-![Playlist](images/playlist.png) ![menu_playlist](images/menu_playlist.png)
+<img width="987" alt="playlist" src="https://user-images.githubusercontent.com/6432774/147943490-defd5fdd-7d39-4ec2-b267-3b7bed49e16a.png" width=50% height=50%>
+
 
 ## Embed prvek
 Samostatnou funkcí je tzv embed prvek určený pro vsazení zvukového dokumentu do externí webové stránky. 
-![Embed prvek](images/embed.png)
+<img width="569" alt="embed" src="https://user-images.githubusercontent.com/6432774/147943602-baf936c7-c572-47e0-bc49-dd7e23e8bdd6.png" width=50% height=50%>
