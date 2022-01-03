@@ -52,3 +52,8 @@ Digitální knihovnu lze procházet podle Žánru a Interpreta. Rozkliknutím vy
 
 ## Playlisty
 Přihlášený uživatel má možnost vytváření Playlistů, do kterých lze zařazovat skladby a mít je pojmenované.
+![Playlist](images/playlist.png) ![menu_playlist](images/menu_playlist.png)
+
+## Embed prvek
+Samostatnou funkcí je tzv embed prvek určený pro vsazení zvukového dokumentu do externí webové stránky. 
+![Embed prvek](images/embed.png)
