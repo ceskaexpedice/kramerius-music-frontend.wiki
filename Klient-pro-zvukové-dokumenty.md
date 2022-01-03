@@ -40,23 +40,23 @@ Stejně jako v klientu systému Kramerius je možné omezit hledání pouze na v
 Pro Album se zobrazuje přehled skladeb. 
 Ve spodní části obrazovky jsou doporučené - dle Žánru a Interpreta.
 
-<img width="979" alt="album" src="https://user-images.githubusercontent.com/6432774/147943353-72e693d0-4e14-446a-9d65-fb2446191d72.png" width=50% height=50%>
+<img alt="album" src="https://user-images.githubusercontent.com/6432774/147943353-72e693d0-4e14-446a-9d65-fb2446191d72.png" width=50% height=50%>
 
 ## Přehrávačka
 Na spodní liště klienta se po volbě přehrát zobrazí přehrávaná skladba.
 Ta může být přehrána jednotlivě nebo v rámci přehrávané fronty skladeb. Tu lze otevřít ikonou šipky v pravé části panelu.
 V případě nedostatečných práv se zobrazí informace : Skladba není veřejně přístupná.
 
-<img width="1212" alt="prehravacka" src="https://user-images.githubusercontent.com/6432774/147943451-a9681a0a-1537-4d8f-820d-2487af8078d8.png" width=50% height=50%>
+<img alt="prehravacka" src="https://user-images.githubusercontent.com/6432774/147943451-a9681a0a-1537-4d8f-820d-2487af8078d8.png" width=50% height=50%>
 
 ## Procházení
 Digitální knihovnu lze procházet podle Žánru a Interpreta. Rozkliknutím vybrané položky přechází uživatel do zobrazení přehledu Alb, kterém do zvolené kategorie patří dle metadatovéhéo popisu.
 
 ## Playlisty
 Přihlášený uživatel má možnost vytváření Playlistů, do kterých lze zařazovat skladby a mít je pojmenované.
-<img width="987" alt="playlist" src="https://user-images.githubusercontent.com/6432774/147943490-defd5fdd-7d39-4ec2-b267-3b7bed49e16a.png" width=50% height=50%>
+<img alt="playlist" src="https://user-images.githubusercontent.com/6432774/147943490-defd5fdd-7d39-4ec2-b267-3b7bed49e16a.png" width=50% height=50%>
 
 
 ## Embed prvek
 Samostatnou funkcí je tzv embed prvek určený pro vsazení zvukového dokumentu do externí webové stránky. 
-<img width="569" alt="embed" src="https://user-images.githubusercontent.com/6432774/147943602-baf936c7-c572-47e0-bc49-dd7e23e8bdd6.png" width=50% height=50%>
+<img alt="embed" src="https://user-images.githubusercontent.com/6432774/147943602-baf936c7-c572-47e0-bc49-dd7e23e8bdd6.png" width=50% height=50%>
