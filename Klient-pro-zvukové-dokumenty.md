@@ -21,7 +21,6 @@ Přihlášení je možné kliknutím na položku v menu - Přihlásit. Uživatel
 Přihlášenému uživateli se zobrazí profilový obrázek. Kliknutím na něj se uživatel může Odhlásit.
 
 Autorizovaný uživatel má možnost sestavování vlastních Playlistů a procházení své Knihovny Alb a Interpretů, které si v rámci procházení označí. 
-![Menu](images/menu.png)
 
 
 ## Vyhledávání
