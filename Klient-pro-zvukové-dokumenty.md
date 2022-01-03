@@ -13,7 +13,6 @@ Uživatel v rámci modulu pracuje napříč zdrojovými digitálními knihovním
 ![rozcestnik](images/home.png)
 
 
-
 ## Anonymní přístup
 Systém umožňuje procházení a hledání pro nepřihlášené uživatele.
 
@@ -30,7 +29,7 @@ Výsledek vyhledávání je uspořádán do formy panelu s náhledem a základn�
 U objektu Album a Skladba je zobrazována zdrojová digitální knihovna formou loga.
 Stejně jako v klientu systému Kramerius je možné omezit hledání pouze na veřejně dostupné zvukové dokumenty.
 
-![Result list](https://drive.google.com/drive/u/0/folders/1AXxNAs0B-GjwYHSZFHb7dwzhueHKtzgK)
+![vysledky](images/resultlist.png)
 
 
 ## Zobrazení
