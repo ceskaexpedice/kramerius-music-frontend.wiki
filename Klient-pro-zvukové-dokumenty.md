@@ -2,9 +2,9 @@
 Aplikace **Klient pro zvukové dokumenty** je rozcestník usnadňující přístup k digitalizovaným zvukovým nahrávkám uloženým v digitálních knihovnách, které využívají systém Kramerius. 
 Umožňuje výhledávat a procházet alba, umělce, žánry a sklady. Přehrávat skladby přes integrovaný přehrávač, vytvářet frontu skladeb a po přihlášení si mohou uživatelé vytvářet vlastní playlisty a přidávat alba a umělce do své knihovny.
 
-Součástí portálu je i serverová vrstva, která sjednocuje data z jednotlivých Krameriů a ukládá uživatelské informace - playlisty a knihovnu.
+Součástí je serverová vrstva, která sjednocuje data z a ukládá uživatelské informace - playlisty a knihovnu.
 
-Portál, který je aplikací vyvinutého modulu je dostupný na http://music.kramerius.org a obsahuje zvukové dokumenty z Krameriů Národního muzea, Moravské zemské knihovny v Brně, Krajské knihovny Františka Bartoše ve Zlíně a Městské knihovny v Praze.
+_Portál, který je aplikací vyvinutého modulu je dostupný na http://music.kramerius.org a obsahuje zvukové dokumenty z Krameriů Národního muzea, Moravské zemské knihovny v Brně, Krajské knihovny Františka Bartoše ve Zlíně a Městské knihovny v Praze._
 
 ## Rozcestník - úvodní stránka
 Jako úvodní stránka se uživateli načítá obrazovka s přehledem objektů rozdělených do jednotlivých Žánrů.
@@ -21,6 +21,7 @@ Přihlášení je možné kliknutím na položku v menu - Přihlásit. Uživatel
 Přihlášenému uživateli se zobrazí profilový obrázek. Kliknutím na něj se uživatel může Odhlásit.
 
 Autorizovaný uživatel má možnost sestavování vlastních Playlistů a procházení své Knihovny Alb a Interpretů, které si v rámci procházení označí. 
+![Menu](images/menu.png)
 
 
 ## Vyhledávání
@@ -37,10 +38,14 @@ Stejně jako v klientu systému Kramerius je možné omezit hledání pouze na v
 Pro Album se zobrazuje přehled skladeb. 
 Ve spodní části obrazovky jsou doporučené - dle Žánru a Interpreta.
 
+![Detail](images/album.png)
+
 ## Přehrávačka
 Na spodní liště klienta se po volbě přehrát zobrazí přehrávaná skladba.
 Ta může být přehrána jednotlivě nebo v rámci přehrávané fronty skladeb. Tu lze otevřít ikonou šipky v pravé části panelu.
 V případě nedostatečných práv se zobrazí informace : Skladba není veřejně přístupná.
+
+![Prehrávačka](images/prehravacka.png)
 
 ## Procházení
 Digitální knihovnu lze procházet podle Žánru a Interpreta. Rozkliknutím vybrané položky přechází uživatel do zobrazení přehledu Alb, kterém do zvolené kategorie patří dle metadatovéhéo popisu.
