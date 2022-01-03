@@ -10,7 +10,7 @@ Portál, který je aplikací vyvinutého modulu je dostupný na http://music.kra
 Jako úvodní stránka se uživateli načítá obrazovka s přehledem objektů rozdělených do jednotlivých Žánrů.
 Menu umožňuje Přihlášení uživatele, Hledání a Procházení.
 Uživatel v rámci modulu pracuje napříč zdrojovými digitálními knihovními.
-![rozcestnik](images/home.png =250x250)
+![rozcestnik](images/home.png)
 
 
 
