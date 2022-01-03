@@ -59,4 +59,6 @@ Přihlášený uživatel má možnost vytváření Playlistů, do kterých lze z
 
 ## Embed prvek
 Samostatnou funkcí je tzv embed prvek určený pro vsazení zvukového dokumentu do externí webové stránky. 
+Funkce je volána ikonou z rozhraní.
+
 <img alt="embed" src="https://user-images.githubusercontent.com/6432774/147943602-baf936c7-c572-47e0-bc49-dd7e23e8bdd6.png" width=50% height=50%>
