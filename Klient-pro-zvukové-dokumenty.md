@@ -10,7 +10,7 @@ _Portál, který je aplikací vyvinutého modulu je dostupný na http://music.kr
 Jako úvodní stránka se uživateli načítá obrazovka s přehledem objektů rozdělených do jednotlivých Žánrů.
 Menu umožňuje Přihlášení uživatele, Hledání a Procházení.
 Uživatel v rámci modulu pracuje napříč zdrojovými digitálními knihovními.
-<img width="1202" alt="home" src="https://user-images.githubusercontent.com/6432774/147942140-2e900196-a86e-4a31-88fb-69b34c6843bd.png" width=50% height=50%)>
+<img width="1202" alt="home" src="https://user-images.githubusercontent.com/6432774/147942140-2e900196-a86e-4a31-88fb-69b34c6843bd.png" width=30% height=30%>
 
 
 ## Anonymní přístup
