@@ -1,8 +1,10 @@
 
-Aplikace **Klient pro zvukové dokumenty** je rozcestník usnadňující přístup k digitalizovaným zvukovým nahrávkám uloženým v digitálních knihovnách, které využívají systém Kramerius. 
+Aplikace **Modul pro zvukové dokumenty** je rozcestník usnadňující přístup k digitalizovaným zvukovým nahrávkám uloženým v digitálních knihovnách, které využívají systém Kramerius. 
 Umožňuje výhledávat a procházet alba, umělce, žánry a sklady. Přehrávat skladby přes integrovaný přehrávač, vytvářet frontu skladeb a po přihlášení si mohou uživatelé vytvářet vlastní playlisty a přidávat alba a umělce do své knihovny.
 
 Součástí je serverová vrstva, která sjednocuje data z a ukládá uživatelské informace - playlisty a knihovnu.
+
+#### Vytvoření modulu zvukový přehrávač pro Kramerius bylo podpořeno z programu MK ČR NAKI v rámci realizace projektu „Nový fonograf: naslouchejme zvuku historie“ (DG18P02OVV032).
 
 _Portál, který je aplikací vyvinutého modulu je dostupný na http://music.kramerius.org a obsahuje zvukové dokumenty z Krameriů Národního muzea, Moravské zemské knihovny v Brně, Krajské knihovny Františka Bartoše ve Zlíně a Městské knihovny v Praze._
 
