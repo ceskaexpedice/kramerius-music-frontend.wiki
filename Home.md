@@ -1,4 +1,4 @@
-## Modul pro zvukové dokumenty publikované v systému Kramerius.
+## Modul Zvukový přehrávač pro Kramerius.
 
 Jedná se o univerzální přehrávací modul - software, který je zakomponovaný prostřednictvím API do systému Kramerius.
 Samotný přehrávač je nezávislou komponentou. 
