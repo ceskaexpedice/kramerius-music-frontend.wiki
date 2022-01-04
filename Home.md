@@ -1,4 +1,4 @@
-Klient pro zvukové dokumenty publikované v systému Kramerius.
+## Modul pro zvukové dokumenty publikované v systému Kramerius.
 
 Jedná se o univerzální přehrávací modul - software, který je zakomponovaný prostřednictvím API do systému Kramerius.
 Samotný přehrávač je nezávislou komponentou. 
