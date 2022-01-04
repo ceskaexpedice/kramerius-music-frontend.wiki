@@ -63,6 +63,7 @@ Přihlášený uživatel má možnost vytváření Playlistů, do kterých lze z
 Samostatnou funkcí je tzv embed prvek určený pro vsazení zvukového dokumentu do externí webové stránky. 
 Příklad kódu:
 
-__<iframe width="100%" height="90px" scrolling="no" frameborder="no" src="http://music.kramerius.org/embed/uuid:54716b08-1189-4cf0-9352-c9d267e444cf"></iframe>__
+`__<iframe width="100%" height="90px" scrolling="no" frameborder="no" src="http://music.kramerius.org/embed/uuid:54716b08-1189-4cf0-9352-c9d267e444cf"></iframe>__`
+
 
 <img alt="embed" src="https://user-images.githubusercontent.com/6432774/147943602-baf936c7-c572-47e0-bc49-dd7e23e8bdd6.png" width=50% height=50%>
