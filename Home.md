@@ -17,4 +17,4 @@ Software releases:
 * BackEnd : [Release v.1](https://github.com/ceskaexpedice/kramerius-music-backend/releases/tag/v1.0.0)
 * FrontEnd : [Release v.1](https://github.com/ceskaexpedice/kramerius-music-frontend/releases/tag/v1.0.0)
 
-Vyvinutý software je aplikován na portále Kramerius-music http://music.kramerius.org/ , kde je možné funkcionalitu testovat na reálných datech připojených digitálních knihoven Kramerius.
+Vyvinutý software je aplikován na portálu Kramerius Music http://music.kramerius.org/ , kde je možné funkcionalitu testovat na reálných datech připojených digitálních knihoven Kramerius.
