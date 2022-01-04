@@ -15,6 +15,7 @@ Uživatel pracuje napříč zdrojovými digitálními knihovními.
 <img alt="home" src="https://user-images.githubusercontent.com/6432774/147942140-2e900196-a86e-4a31-88fb-69b34c6843bd.png" width=50% height=50%>
 
 
+
 ## Anonymní přístup
 Systém umožňuje procházení a hledání pro nepřihlášené uživatele.
 
@@ -60,6 +61,8 @@ Přihlášený uživatel má možnost vytváření Playlistů, do kterých lze z
 
 ## Embed prvek
 Samostatnou funkcí je tzv embed prvek určený pro vsazení zvukového dokumentu do externí webové stránky. 
-Funkce je volána ikonou z rozhraní.
+Příklad kódu:
+
+__<iframe width="100%" height="90px" scrolling="no" frameborder="no" src="http://music.kramerius.org/embed/uuid:54716b08-1189-4cf0-9352-c9d267e444cf"></iframe>__
 
 <img alt="embed" src="https://user-images.githubusercontent.com/6432774/147943602-baf936c7-c572-47e0-bc49-dd7e23e8bdd6.png" width=50% height=50%>
