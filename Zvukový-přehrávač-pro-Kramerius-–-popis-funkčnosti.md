@@ -1,4 +1,4 @@
-Modul **Zvukový přehrávač pro Kramerius** je zajišťuje formou rozcestníku přístup k digitalizovaným zvukovým nahrávkám uloženým v digitálních knihovnách, které využívají systém Kramerius. 
+Modul **Zvukový přehrávač pro Kramerius** zajišťuje přístup k digitalizovaným zvukovým nahrávkám uloženým v digitálních knihovnách, které využívají systém Kramerius. 
 Umožňuje vyhledávat a procházet alba, umělce, žánry a sklady, přehrávat skladby přes integrovaný přehrávač, vytvářet frontu skladeb a po uživatelském přihlášení také vytvářet vlastní playlisty a přidávat alba a umělce do své knihovny.
 
 Součástí softwarového řešení je serverová vrstva, která sjednocuje data a ukládá uživatelské informace - playlisty a knihovnu.
