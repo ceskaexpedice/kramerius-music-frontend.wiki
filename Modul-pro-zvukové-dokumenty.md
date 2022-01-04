@@ -4,7 +4,7 @@ Umožňuje výhledávat a procházet alba, umělce, žánry a sklady. Přehráva
 
 Součástí je serverová vrstva, která sjednocuje data z a ukládá uživatelské informace - playlisty a knihovnu.
 
-#### Vytvoření modulu zvukový přehrávač pro Kramerius bylo podpořeno z programu MK ČR NAKI v rámci realizace projektu „Nový fonograf: naslouchejme zvuku historie“ (DG18P02OVV032).
+**Vytvoření modulu zvukový přehrávač pro Kramerius bylo podpořeno z programu MK ČR NAKI v rámci realizace projektu „Nový fonograf: naslouchejme zvuku historie“ (DG18P02OVV032).**
 
 _Portál, který je aplikací vyvinutého modulu je dostupný na http://music.kramerius.org a obsahuje zvukové dokumenty z Krameriů Národního muzea, Moravské zemské knihovny v Brně, Krajské knihovny Františka Bartoše ve Zlíně a Městské knihovny v Praze._
 
