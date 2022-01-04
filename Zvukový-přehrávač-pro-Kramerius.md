@@ -1,17 +1,17 @@
 
-Aplikace **Modul pro zvukové dokumenty** je rozcestník usnadňující přístup k digitalizovaným zvukovým nahrávkám uloženým v digitálních knihovnách, které využívají systém Kramerius. 
-Umožňuje výhledávat a procházet alba, umělce, žánry a sklady. Přehrávat skladby přes integrovaný přehrávač, vytvářet frontu skladeb a po přihlášení si mohou uživatelé vytvářet vlastní playlisty a přidávat alba a umělce do své knihovny.
+Modul **Zvukový přehrávač pro Kramerius** je zajišťuje formou rozcestníku přístup k digitalizovaným zvukovým nahrávkám uloženým v digitálních knihovnách, které využívají systém Kramerius. 
+Umožňuje vyhledávat a procházet alba, umělce, žánry a sklady, přehrávat skladby přes integrovaný přehrávač, vytvářet frontu skladeb a po uživatelském přihlášení také vytvářet vlastní playlisty a přidávat alba a umělce do své knihovny.
 
-Součástí je serverová vrstva, která sjednocuje data z a ukládá uživatelské informace - playlisty a knihovnu.
+Součástí softwarového řešení je serverová vrstva, která sjednocuje data a ukládá uživatelské informace - playlisty a knihovnu.
 
-**Vytvoření modulu zvukový přehrávač pro Kramerius bylo podpořeno z programu MK ČR NAKI v rámci realizace projektu „Nový fonograf: naslouchejme zvuku historie“ (DG18P02OVV032).**
+**Vytvoření modulu Zvukový přehrávač pro Kramerius bylo podpořeno z programu MK ČR NAKI v rámci realizace projektu „Nový fonograf: naslouchejme zvuku historie“ (DG18P02OVV032).**
 
 _Portál, který je aplikací vyvinutého modulu je dostupný na http://music.kramerius.org a obsahuje zvukové dokumenty z Krameriů Národního muzea, Moravské zemské knihovny v Brně, Krajské knihovny Františka Bartoše ve Zlíně a Městské knihovny v Praze._
 
 ## Rozcestník - úvodní stránka
 Jako úvodní stránka se uživateli načítá obrazovka s přehledem objektů rozdělených do jednotlivých Žánrů.
 Menu umožňuje Přihlášení uživatele, Hledání a Procházení.
-Uživatel v rámci modulu pracuje napříč zdrojovými digitálními knihovními.
+Uživatel pracuje napříč zdrojovými digitálními knihovními.
 
 <img alt="home" src="https://user-images.githubusercontent.com/6432774/147942140-2e900196-a86e-4a31-88fb-69b34c6843bd.png" width=50% height=50%>
 
