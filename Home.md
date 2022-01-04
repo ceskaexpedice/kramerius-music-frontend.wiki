@@ -3,7 +3,7 @@
 Jedná se o univerzální přehrávací modul - software, který je zakomponovaný prostřednictvím API do systému Kramerius.
 Samotný přehrávač je nezávislou komponentou. 
 Modul přehrává fyzický soubor v běžných komerčních formátech a standardech (mp3, mpeg-4 audio, wav), ke kterému má přístup, a také  přehrává streamovaný obsah (např. z platformy wowza). 
-Na základě doprovodných informacích načtených prostřednictvím API je možné v rámci digitální knihovny řídit práva. (Ověřová je na možnosti přehrání úseku (ukázky).
+Na základě informacích načtených prostřednictvím API je možné v rámci digitální knihovny řídit přístupová práva k objektům. (Přístup je ověřován při přehrání zvuku).
 
 Přehrávač zobrazuje další informace o objektu načtené prostřednictvím API Krameria.
 Výběr polí k zobrazení a mapování externích informací je záležitost konfigurace.
