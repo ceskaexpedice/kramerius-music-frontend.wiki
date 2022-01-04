@@ -8,7 +8,7 @@ Na základě doprovodných informacích načtených prostřednictvím API je mo�
 Přehrávač zobrazuje další informace o objektu načtené prostřednictvím API Krameria.
 Výběr polí k zobrazení a mapování externích informací je záležitost konfigurace.
 
-Modul přehrávače je volně dostupný pod licenci GNU GPL (jako systém Kramerius)
+Modul přehrávače je volně dostupný pod licenci GNU GPL (stejně jako systém Kramerius).
 Zvukové dokumenty budou dále podporovány v rámci vývoje Krameria
 
 Popis funkčnosti/manuál: https://github.com/ceskaexpedice/kramerius-music-frontend/wiki/Zvukov%C3%BD-p%C5%99ehr%C3%A1va%C4%8D-pro-Kramerius-%E2%80%93-popis
