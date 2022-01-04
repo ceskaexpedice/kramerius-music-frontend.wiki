@@ -11,7 +11,7 @@ Výběr polí k zobrazení a mapování externích informací je záležitost ko
 Modul přehrávače je volně dostupný pod licenci GNU GPL (jako systém Kramerius)
 Zvukové dokumenty budou dále podporovány v rámci vývoje Krameria
 
-Popis funkčnosti https://github.com/ceskaexpedice/kramerius-music-frontend/wiki/Zvukov%C3%BD-p%C5%99ehr%C3%A1va%C4%8D-pro-Kramerius-%E2%80%93-popis
+Popis funkčnosti/manuál: https://github.com/ceskaexpedice/kramerius-music-frontend/wiki/Zvukov%C3%BD-p%C5%99ehr%C3%A1va%C4%8D-pro-Kramerius-%E2%80%93-popis
 
 Software releases: 
 * BackEnd : [Release v.1](https://github.com/ceskaexpedice/kramerius-music-backend/releases/tag/v1.0.0)
